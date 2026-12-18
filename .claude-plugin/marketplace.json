@@ -1,0 +1,14 @@
+{
+  "description": "Normalize bulk PDF library filenames with a naming grammar, a confidence gate, a dry-run default and an append-only audit log. Part of the Arcanum suite of Claude Code plugins.",
+  "name": "pdf-naming-protocol",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "Normalize bulk PDF library filenames with a naming grammar, a confidence gate, a dry-run default and an append-only audit log.",
+      "name": "pdf-naming-protocol",
+      "source": "./plugins/pdf-naming-protocol"
+    }
+  ]
+}
